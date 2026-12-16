@@ -8,6 +8,5 @@ context('Hello World!', () => {
     it('p should have text Hello World!', () => {
         cy.get('p')
             .should('have.text', 'Hello World!');
-            
     });
 })
